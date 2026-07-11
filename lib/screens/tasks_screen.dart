@@ -18,9 +18,9 @@ class _TasksScreenState extends State<TasksScreen> {
   String get pageTitle {
     switch (selectedDay) {
       case -1:
-        return 'Yesterdid';
+        return 'Yesterday';
       case 1:
-        return 'Tomorrowill';
+        return 'Tomorrow';
       default:
         return 'Todoey';
     }
